@@ -41,8 +41,8 @@ importers:
         specifier: ^5.35.2
         version: 5.35.2
       undici:
-        specifier: ^7.30.1
-        version: 7.30.1
+        specifier: ^8.0.0
+        version: 8.14.1
     devDependencies:
       '@base-ui/react':
         specifier: ^1.5.0
@@ -4361,6 +4361,10 @@ packages:
   undici@7.30.1:
     resolution: {integrity: sha512-03KrMbjIFDWQR5RNPrSw3bd1r12JpyFQl9/yxjUbJtqkjmllqC5lFjZh6ujeuJCKr8EOQvRW872Oy/az+nLYxg==}
     engines: {node: '>=20.18.1'}
+
+  undici@8.14.1:
+    resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
+    engines: {node: '>=22.19.0'}
 
   unified@11.0.5:
     resolution: {integrity: sha512-xKvGhPWw3k84Qjh8bI3ZeJjqnyadK+GEFtazSfZv/rKeTkTjOJho6mFqh2SM96iIcZokxiOpg78GazTSg8+KHA==}
@@ -9264,7 +9268,10 @@ snapshots:
 
   undici@6.29.1: {}
 
-  undici@7.30.1: {}
+  undici@7.30.1:
+    optional: true
+
+  undici@8.14.1: {}
 
   unified@11.0.5:
     dependencies:
